@@ -1,0 +1,4 @@
+- What is Git? -> For version control
+- What is a fork? -> To create a git-hub side copy
+- What is a clone? -> To copy the repo locally
+- What is a Pull Request? -> To merge our changes in another repo or branch
